@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bohdan — Web Portfolio</title>
+    <meta name="description" content="Портфоліо Bohdan: навчальні концепти сайтів, макети у Figma та верстка на HTML і CSS.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home" aria-label="Bohdan — на початок сторінки">
+      <span class="brand-name">Bohdan</span>
+      <span class="brand-label">WEB PORTFOLIO</span>
+    </a>
+
+    <a class="header-button" href="#contacts">Написати мені</a>
+
+    <nav class="main-nav" aria-label="Основна навігація">
+      <a href="#projects">Проєкти</a>
+      <a href="#services">Послуги</a>
+      <a href="#about">Про мене</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <h1>Від макета у Figma — до готового сайту</h1>
+        <p>
+          Створюю односторінкові сайти на HTML і CSS. У портфоліо —
+          три навчальні концепти для різних типів бізнесу.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Переглянути роботи</a>
+          <a class="button button-outline" href="#process">Як я працюю</a>
+        </div>
+      </div>
+
+      <div class="hero-gallery" aria-label="Приклади моїх сайтів">
+        <img
+          class="hero-image hero-image-one"
+          src="img/Luma-Demonstration.png"
+          alt="Приклад дизайну сайту Luma Hair Studio"
+        >
+        <img
+          class="hero-image hero-image-two"
+          src="img/Pause-Demonstration.png"
+          alt="Приклад дизайну сайту Pause Coffee Room"
+        >
+        <img
+          class="hero-image hero-image-three"
+          src="img/Rukh-Demonstration.png"
+          alt="Приклад дизайну сайту РУХ Personal Training"
+        >
+      </div>
+    </section>
+
+    <section class="projects section-wrap" id="projects">
+      <h2 class="section-title">Три концепти,<br>три різні задачі</h2>
+
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-intro">
+            <h3>Luma Hair Studio</h3>
+            <span class="project-label">Концепт</span>
+            <p>Концепт сайту студії зачісок: послуги, галерея, опис стилістки й контакти.</p>
+          </div>
+
+          <img
+            class="project-image"
+            src="img/Screenshot-Luma.png"
+            alt="Знімок сайту Luma Hair Studio"
+            loading="lazy"
+          >
+
+          <div class="project-actions">
+            <a class="button button-primary" href="https://blopatnuk-png.github.io/luma-hair-studio-demo/" target="_blank" rel="noopener noreferrer">
+              Відкрити сайт ↗
+            </a>
+            <a class="button button-outline" href="https://github.com/blopatnuk-png/luma-hair-studio-demo" target="_blank" rel="noopener noreferrer">
+              Подивитися код
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-intro">
+            <h3>Pause Coffee Room</h3>
+            <span class="project-label">Концепт</span>
+            <p>Концепт сайту кав’ярні: меню, галерея, опис закладу й інформація для відвідувачів.</p>
+          </div>
+
+          <img
+            class="project-image"
+            src="img/Screenshot-Pause.png"
+            alt="Знімок сайту Pause Coffee Room"
+            loading="lazy"
+          >
+
+          <div class="project-actions">
+            <a class="button button-primary" href="https://blopatnuk-png.github.io/pause-coffee-room-demo/" target="_blank" rel="noopener noreferrer">
+              Відкрити сайт ↗
+            </a>
+            <a class="button button-outline" href="https://github.com/blopatnuk-png/pause-coffee-room-demo" target="_blank" rel="noopener noreferrer">
+              Подивитися код
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-intro">
+            <h3>РУХ Personal Training</h3>
+            <span class="project-label">Концепт</span>
+            <p>Концепт сайту тренера: формати тренувань, знайомство з тренером і демонстраційні контакти.</p>
+          </div>
+
+          <img
+            class="project-image"
+            src="img/Screenshot-Rukh.png"
+            alt="Знімок сайту РУХ Personal Training"
+            loading="lazy"
+          >
+
+          <div class="project-actions">
+            <a class="button button-primary" href="https://blopatnuk-png.github.io/rukh-personal-training-demo/" target="_blank" rel="noopener noreferrer">
+              Відкрити сайт ↗
+            </a>
+            <a class="button button-outline" href="https://github.com/blopatnuk-png/rukh-personal-training-demo" target="_blank" rel="noopener noreferrer">
+              Подивитися код
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <h2 class="section-title">Що входить у мою роботу</h2>
+
+      <div class="service-list">
+        <article class="service-card">
+          <h3><span>01</span> · Дизайн</h3>
+          <p>Макет у Figma, структура сторінки, кольори й шрифти.</p>
+        </article>
+
+        <article class="service-card">
+          <h3><span>02</span> · Верстка</h3>
+          <p>Переношу макет у HTML і CSS та адаптую для телефона й комп’ютера.</p>
+        </article>
+
+        <article class="service-card">
+          <h3><span>03</span> · Запуск</h3>
+          <p>Перевіряю посилання й публікую статичний сайт.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="process section-wrap" id="process">
+      <h2 class="section-title">Мій процес</h2>
+
+      <ol class="process-list">
+        <li>Задача</li>
+        <li>Макет у Figma</li>
+        <li>Верстка</li>
+        <li>Перевірка</li>
+        <li>Публікація</li>
+      </ol>
+
+      <p class="process-note">
+        Спочатку погоджую структуру й вигляд сторінки, потім переношу макет
+        у код і перевіряю його на телефоні.
+      </p>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <h2 class="section-title">Як я створюю сайти</h2>
+      <p>
+        Я вивчаю веброзробку та роблю односторінкові сайти на HTML і CSS.
+        Мені подобається перетворювати макет у Figma на зрозумілу сторінку,
+        якою зручно користуватися на телефоні.
+      </p>
+
+      <h3>Які технології я використовую:</h3>
+      <p class="technology-list">Figma · HTML · CSS · GitHub Pages</p>
+    </section>
+
+    <section class="contacts section-wrap" id="contacts">
+      <h2 class="section-title">Є ідея для сайту?</h2>
+      <p>Напиши мені й коротко розкажи, що хочеш створити.</p>
+      <span class="contact-label">Мій Instagram</span>
+      <a class="instagram-link" href="https://www.instagram.com/bohdan.web/" target="_blank" rel="noopener noreferrer">
+        @bohdan.web
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Bohdan · Сайти й концепти для портфоліо</p>
+
+    <nav class="footer-nav" aria-label="Навігація у футері">
+      <a href="#projects">Проєкти</a>
+      <a href="#services">Послуги</a>
+      <a href="#about">Про мене</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+  </footer>
+</body>
+</html>
